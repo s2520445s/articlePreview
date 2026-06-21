@@ -1,0 +1,110 @@
+body{
+    background-color: hsl(210, 46%, 95%);
+    font-family: "Manrope", sans-serif;
+    font-weight: 500;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    background-color: white;
+    display: flex;
+    width:700px;
+    border-radius: 10px;
+}
+.picture{
+    width:40%;
+    display: block;
+    object-fit: cover;
+    object-position: left center;
+}
+.content{
+    width:60%;
+    padding: 32px;
+}
+.avatar{
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+}
+.profile{
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap:1rem;
+}
+.profile-text{
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.name,
+.date {
+  margin: 0;
+}
+.share-button{
+    background-color:hsl(210, 46%, 95%) ;
+    margin-left: auto;
+    width: 2rem;
+    height: 2rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+}
+p{
+    font-size: 13px;
+    color:hsl(214, 17%, 51%);
+} 
+.text h2{
+    margin-top: 0px;
+    font-size: 1.25rem;
+    color:hsl(217, 19%, 35%);
+    font-weight: 700;
+}
+.name{
+    color:hsl(217, 19%, 35%);
+    font-weight: 700;
+}
+.date{
+    color:hsl(212, 23%, 69%);
+}
+
+.share-popup {
+  position: absolute;
+  right: -70px;
+  bottom: 55px;
+
+  background-color: hsl(217, 19%, 35%);
+  color: hsl(212, 23%, 69%);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  opacity: 0;
+  pointer-events: none;
+}
+
+.share-popup span {
+  font-size: 0.75rem;
+  letter-spacing: 0.3rem;
+}
+
+.share-popup.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+.share-popup::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%);
+
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid hsl(217, 19%, 35%);
+}
